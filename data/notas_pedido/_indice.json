@@ -95,6 +95,14 @@
       "fecha_entrega_esperada": null,
       "total": 55,
       "estado": "pendiente"
+    },
+    {
+      "id": "Pedido #45511 - 24.11.26",
+      "proveedor": null,
+      "fecha_emision": "2026-11-24",
+      "fecha_entrega_esperada": null,
+      "total": 34,
+      "estado": "pendiente"
     }
   ]
 }

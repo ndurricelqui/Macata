@@ -1,0 +1,27 @@
+{
+  "id": "Pedido #45511 - 24.11.26",
+  "numero_pedido": "45511",
+  "fecha_emision": "2026-11-24",
+  "proveedor": {
+    "nombre": null,
+    "cuit": null
+  },
+  "estado": "pendiente",
+  "items": [
+    { "codigo": null, "descripcion": "Camisa Cairo", "color": "ARENA", "talle": "S", "cantidad_solicitada": 3 },
+    { "codigo": null, "descripcion": "Camisa Cairo", "color": "ARENA", "talle": "M", "cantidad_solicitada": 5 },
+    { "codigo": null, "descripcion": "Camisa Cairo", "color": "ARENA", "talle": "L", "cantidad_solicitada": 5 },
+    { "codigo": null, "descripcion": "Camisa Cairo", "color": "ARENA", "talle": "XL", "cantidad_solicitada": 5 },
+    { "codigo": null, "descripcion": "Camisa Cairo", "color": "MARRÓN", "talle": "S", "cantidad_solicitada": 3 },
+    { "codigo": null, "descripcion": "Camisa Cairo", "color": "MARRÓN", "talle": "M", "cantidad_solicitada": 3 },
+    { "codigo": null, "descripcion": "Camisa Cairo", "color": "MARRÓN", "talle": "L", "cantidad_solicitada": 5 },
+    { "codigo": null, "descripcion": "Camisa Cairo", "color": "MARRÓN", "talle": "XL", "cantidad_solicitada": 5 }
+  ],
+  "totales": {
+    "subtotal": 0,
+    "iva": 0,
+    "total": 34
+  },
+  "observaciones": "SUCURSAL CORDOBA - Avenida Rafael Nuñez 4535 CP:5009 (CORDOBA)",
+  "creado_en": "2026-11-24T00:00:00"
+}
