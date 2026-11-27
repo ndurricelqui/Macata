@@ -1,0 +1,29 @@
+{
+  "id": "Pedido #45695 - 27.11.26",
+  "numero_pedido": "45695",
+  "fecha_emision": "2026-11-27",
+  "proveedor": {
+    "nombre": null,
+    "cuit": null
+  },
+  "estado": "pendiente",
+  "items": [
+    { "codigo": null, "descripcion": "Remera Polo", "color": "GRIS MELANGE", "talle": "S", "cantidad_solicitada": 5 },
+    { "codigo": null, "descripcion": "Remera Polo", "color": "GRIS MELANGE", "talle": "M", "cantidad_solicitada": 45 },
+    { "codigo": null, "descripcion": "Remera Polo", "color": "GRIS MELANGE", "talle": "L", "cantidad_solicitada": 20 },
+    { "codigo": null, "descripcion": "Remera Polo", "color": "GRIS MELANGE", "talle": "XL", "cantidad_solicitada": 20 },
+    { "codigo": null, "descripcion": "Remera Polo", "color": "NEGRO", "talle": "S", "cantidad_solicitada": 5 },
+    { "codigo": null, "descripcion": "Remera Polo", "color": "NEGRO", "talle": "M", "cantidad_solicitada": 5 },
+    { "codigo": null, "descripcion": "Remera Polo", "color": "NEGRO", "talle": "L", "cantidad_solicitada": 10 },
+    { "codigo": null, "descripcion": "Remera Polo", "color": "NEGRO", "talle": "XL", "cantidad_solicitada": 10 },
+    { "codigo": null, "descripcion": "Remera Polo", "color": "NEGRO", "talle": "XXL", "cantidad_solicitada": 5 },
+    { "codigo": null, "descripcion": "Remera Polo", "color": "NEGRO", "talle": "XXXL", "cantidad_solicitada": 5 }
+  ],
+  "totales": {
+    "subtotal": 0,
+    "iva": 0,
+    "total": 130
+  },
+  "observaciones": "SUCURSAL CORDOBA - Avenida Rafael Nuñez 4535 CP:5009 (CORDOBA)",
+  "creado_en": "2026-11-27T00:00:00"
+}
