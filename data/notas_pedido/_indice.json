@@ -47,6 +47,22 @@
       "fecha_entrega_esperada": null,
       "total": 130,
       "estado": "pendiente"
+    },
+    {
+      "id": "Pedido #45869 - 02.12.26",
+      "proveedor": null,
+      "fecha_emision": "2026-12-02",
+      "fecha_entrega_esperada": null,
+      "total": 42,
+      "estado": "pendiente"
+    },
+    {
+      "id": "Pedido #45870 - 02.12.26",
+      "proveedor": null,
+      "fecha_emision": "2026-12-02",
+      "fecha_entrega_esperada": null,
+      "total": 60,
+      "estado": "pendiente"
     }
   ]
 }
